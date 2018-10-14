@@ -4,9 +4,8 @@
 
 **Research**
 
-* [About data validation]()
-* [Similar project]()
+* [About data validation](https://github.com/MrMuMu/netSchematron/issues/1)
+* [Similar projects](https://github.com/MrMuMu/netSchematron/issues/3)
 
 **Meeting Notes**
-
 * [Meeting Note 1]()
