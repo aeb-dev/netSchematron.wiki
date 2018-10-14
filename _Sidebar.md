@@ -1,12 +1,11 @@
 **Project**
-* [Project Description]()
-* [Problem Statement]()
+    
+  * [Project Description](https://github.com/MrMuMu/netSchematron/wiki/Project-Description)
+  * [Problem Statement](https://github.com/MrMuMu/netSchematron/wiki/Problem-Statement)
 
 **Research**
-
-* [About data validation]()
-* [Similar project]()
+  * [About data validation](https://github.com/MrMuMu/netSchematron/issues/1)
+  * [Similar projects](https://github.com/MrMuMu/netSchematron/issues/3)
 
 **Meeting Notes**
-
-* [Meeting Note 1]()
+  * [Meeting Note 2018.10.08](https://github.com/MrMuMu/netSchematron/wiki/Meeting-Note-2018.10.08)
