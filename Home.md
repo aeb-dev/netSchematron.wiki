@@ -10,3 +10,6 @@
 **Meeting Notes**
   * [Meeting Note - 2018.10.08](https://github.com/MrMuMu/netSchematron/wiki/Meeting-Note-2018.10.08)
   * [Meeting Note - 2018.10.15](https://github.com/MrMuMu/netSchematron/wiki/Meeting-Note---2018.10.15)
+
+**Heavy Duty Items**
+  * [XPath Specs](https://www.w3.org/TR/xpath-31/)
