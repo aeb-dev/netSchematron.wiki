@@ -1,0 +1,3 @@
+- Validation/feasibility of lex/parser generator analysis
+- Wiki should be updated. (Also add heavy duty items)
+- Start project report
