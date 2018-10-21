@@ -1,1 +1,1 @@
-to be filled
+Current .NET Core version does not support above XPath 1.0. In order to be able to use applications such as schematron which uses xpath language, a new library should be implemented.
