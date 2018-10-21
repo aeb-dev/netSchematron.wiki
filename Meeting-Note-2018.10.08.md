@@ -1,1 +1,2 @@
-to be filled
+- Current parsing strategy should be changed to grammar lexing and parser generator.
+- Research for lexing and parser generator should be done until next week.
