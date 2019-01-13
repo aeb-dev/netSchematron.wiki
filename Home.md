@@ -14,5 +14,5 @@
 **Heavy Duty Items**
   * [XPath Specs](https://www.w3.org/TR/xpath-31/)
 
-**Papers**
+**Related Files**
   * [Report](https://docs.google.com/document/d/17YvLXV6ydjR6GcYsIKDKH2Lm7tYWfu5HjVO_uDUMyas/edit?usp=sharing)
